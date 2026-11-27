@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sspdesign.themestudio",
+      "sha256_cert_fingerprints": [
+        "F6:A8:FC:89:7F:A2:AA:6A:AD:6D:0A:9E:8B:29:BE:25:F3:92:E6:7C:EB:11:79:C8:2C:6C:EF:38:BD:0E:A7:1A"
+      ]
+    }
+  }
+]
